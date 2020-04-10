@@ -26,5 +26,11 @@ Right click a spawner opens a GUI to upgrade the spawner, you can upgrade the fo
 - Activation range
 
 ### Teleporters
-Right click a bed with an ender pearl in your hands to place an end gate that with teleports you to your bed spawn location.
-Left click an end gate (only in overworld) to destroy it and get an ender pearl back.
+(old technique)
+~~Right click a bed with an ender pearl in your hands to place an end gate that with teleports you to your bed spawn location.
+Left click an end gate (only in overworld) to destroy it and get an ender pearl back.~~
+
+Rename a chorus fruit with coordinates and eat it !
+
+### Mob eggs
+You can collect mob spawn eggs by lowering their health to 1 HP and then throw them an egg.
