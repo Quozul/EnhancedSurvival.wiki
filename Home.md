@@ -33,4 +33,4 @@ Left click an end gate (only in overworld) to destroy it and get an ender pearl 
 Rename a chorus fruit with coordinates and eat it !
 
 ### Mob eggs
-You can collect mob spawn eggs by lowering their health to 1 HP and then throw them an egg.
+You can collect mob spawn eggs by lowering their health to 1 HP and then throw them an egg, you'll have a 10% chance to drop the egg but even if it doesn't drop the egg, the mob will still die.
